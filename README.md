@@ -4,7 +4,7 @@
 - 💞️ I’m looking to collaborate on websites, games, applications development, etc. 
 - 📫 How to reach me instagram -wobo_w, LindIn-wol bol wol majok
 - 😄 Pronouns: His/Him
-- ⚡ Fun fact: The Google founders didn't imagine they would become billionaires. 
+- ⚡ Fun fact: Did you know South Sudan has one of the tallest people in the world? 
 
 <!---
 wol-bol-w-majok/wol-bol-w-majok is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
